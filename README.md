@@ -1,11 +1,7 @@
 
 
 # SIRCIP - Percepciones Convenio Multilateral
-<!-- /!\ Non OCA Context : Set here the badge of your runbot / runboat instance. -->
 [![Pre-commit Status](https://github.com/fsuleorigami/sircip/actions/workflows/pre-commit.yml/badge.svg?branch=19.0)](https://github.com/fsuleorigami/sircip/actions/workflows/pre-commit.yml?query=branch%3A19.0)
-[![Build Status](https://github.com/fsuleorigami/sircip/actions/workflows/test.yml/badge.svg?branch=19.0)](https://github.com/fsuleorigami/sircip/actions/workflows/test.yml?query=branch%3A19.0)
-[![codecov](https://codecov.io/gh/fsuleorigami/sircip/branch/19.0/graph/badge.svg)](https://codecov.io/gh/fsuleorigami/sircip)
-<!-- /!\ Non OCA Context : Set here the badge of your translation instance. -->
 
 <!-- /!\ do not modify above this line -->
 
@@ -17,7 +13,9 @@ SIRCIP perception agent (Convenio Multilateral, Argentina): l10n_ar_sircip
 
 [//]: # (addons)
 
-This part will be replaced when running the oca-gen-addons-table script from OCA/maintainer-tools.
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[l10n_ar_sircip](l10n_ar_sircip/) | 19.0.1.0.0 | [fsuleorigami](https://github.com/fsuleorigami) | SIRCIP perception agent for the Convenio Multilateral (Argentina)
 
 [//]: # (end addons)
 
@@ -25,11 +23,13 @@ This part will be replaced when running the oca-gen-addons-table script from OCA
 
 ## Licenses
 
-This repository is licensed under [AGPL-3.0](LICENSE).
+The module `l10n_ar_sircip` is licensed under [LGPL-3](LICENSE). The original work is Copyright (c) ADHOC SA;
+the changes in this repository are by Origami Software. See [NOTICE.md](NOTICE.md) for the details, including
+the license of the repository scaffolding (MIT, from OCA/oca-addons-repo-template).
 
-However, each module can have a totally different license, as long as they adhere to Origami Software
-policy. Consult each module's `__manifest__.py` file, which contains a `license` key
-that explains its license.
+Each module can have its own license: consult its `__manifest__.py` file (`license` key).
 
-----
-<!-- /!\ Non OCA Context : Set here the full description of your organization. -->
+## Dependencies
+
+* Odoo 19.0.
+* `l10n_ar_account_reports`, from [ingadhoc/odoo-argentina-ee](https://github.com/ingadhoc/odoo-argentina-ee), which is not part of this repository.

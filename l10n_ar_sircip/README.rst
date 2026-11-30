@@ -28,7 +28,7 @@ Brutos bajo el régimen de **Convenio Multilateral**. Es el equivalente al SIPRI
 Instalación
 ===========
 
-#. Instalar el módulo ``l10n_ar_account_tax_settlement`` (dependencia obligatoria).
+#. Instalar el módulo ``l10n_ar_account_reports`` (dependencia obligatoria).
 #. Instalar este módulo ``l10n_ar_sircip``.
 #. Instalar no configura ninguna compañía: cada agente se activa desde Ajustes (ver Configuración). Solo con
    datos de demostración la compañía RI demo queda como agente, con el padrón de prueba del mes anterior y del
@@ -45,7 +45,8 @@ Instalación
      no caen en ninguna otra posición fiscal.
    * La línea SIRCIP (percepción, ``Percepción SIRCIP por no inscripto``, archivo de padrón) en cada
      posición fiscal que ya tenga líneas de percepción: una factura toma una sola posición fiscal.
-   * Diario de liquidación **Liquidación SIRCIP Aplicado**, con la etiqueta ``Perc IIBB SIRCIP Aplicada``.
+   * Informe de liquidación **SIRCIP** (``account.report``) y declaración (``account.return.type``) mensual, con el
+     botón **TXT DDJJ SIRCIP** en el menú de acciones del informe.
 
 Configuración
 =============
@@ -224,12 +225,10 @@ contacto (``l10n_ar.partner.tax``). El campo **Referencia** guarda lo que usa la
 Generación del TXT de DDJJ
 --------------------------
 
-#. Ir al diario **Liquidación SIRCIP Aplicado**.
-#. Seleccionar las percepciones del período a liquidar.
-#. Usar la acción **Descargar TXT** para generar el archivo ``SIRCIP_DDJJ_<aaaamm>.zip``, con un
+#. Ir a ``Contabilidad → Informes → Impuestos``, abrir el informe **SIRCIP** y elegir el período.
+#. Usar el botón **TXT DDJJ SIRCIP** (menú de acciones del informe) para generar el archivo ``SIRCIP_DDJJ_<aaaamm>.zip``, con un
    único ``SIRCIP_DDJJ_<aaaamm>.txt`` adentro, como lo pide el portal. El período es el mes de las
-   percepciones (si son de varios meses, ``SIRCIP_DDJJ_<desde>_<hasta>``). En el diario, el tipo de liquidación es **TXT DDJJ
-   SIRCIP (módulo SIRCIP)**.
+   percepciones (si son de varios meses, ``SIRCIP_DDJJ_<desde>_<hasta>``).
 #. Importar el ZIP en el menú *Declaraciones Juradas* del `Portal Federal Tributario <https://www.ca.gob.ar/sistemas/sircip>`_.
    El portal pide además tipear a mano la **cantidad de registros** y el **monto total** (suma del monto
    percibido, campo 14): la ventana de descarga los muestra en un aviso arriba del archivo.
@@ -349,8 +348,22 @@ Autores
 -------
 
 * |company|
+* Origami Software
 
 Maintainer
 ----------
 
 |company_logo|
+
+Contribuidores
+--------------
+
+* ADHOC SA: módulo original.
+* Origami Software: adaptación y mantenimiento de las versiones 17.0, 18.0 y 19.0 en este repositorio.
+
+Licencia
+--------
+
+Este módulo es software libre bajo la licencia `LGPL-3 <https://www.gnu.org/licenses/lgpl-3.0.html>`_.
+Conserva el aviso de copyright de ADHOC SA, autor original; las modificaciones son de Origami Software y se
+publican bajo la misma licencia.
