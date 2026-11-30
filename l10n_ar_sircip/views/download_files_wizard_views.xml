@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Note above the files, e.g. the record count and total amount the SIRCIP portal asks to type by hand -->
+    <record id="download_files_wizard_sircip" model="ir.ui.view">
+        <field name="name">download_files_wizard.sircip</field>
+        <field name="model">res.download_files_wizard</field>
+        <field name="inherit_id" ref="account_tax_settlement.download_files_wizard"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='line_ids']" position="before">
+                <div class="alert alert-info" role="alert" invisible="not notes">
+                    <field name="notes" nolabel="1"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

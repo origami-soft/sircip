@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- SIRCIP data cached in the partner perception aliquots (Accounting tab of the contact) -->
+    <record id="view_res_partner_arba_alicuot_form_sircip" model="ir.ui.view">
+        <field name="name">res.partner.arba_alicuot.form.sircip</field>
+        <field name="model">res.partner.arba_alicuot</field>
+        <field name="inherit_id" ref="l10n_ar_account_withholding.view_res_partner_arba_alicuot_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='grupo_retencion']" position="after">
+                <field name="l10n_ar_sircip_in_padron" invisible="not l10n_ar_sircip_letter and not l10n_ar_sircip_campo7 and not l10n_ar_sircip_in_padron" readonly="1"/>
+                <field name="l10n_ar_sircip_letter" invisible="not l10n_ar_sircip_in_padron" readonly="1"/>
+                <field name="l10n_ar_sircip_campo7" invisible="not l10n_ar_sircip_in_padron" readonly="1"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

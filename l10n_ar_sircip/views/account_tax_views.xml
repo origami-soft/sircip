@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_tax_form_sircip" model="ir.ui.view">
+        <field name="name">account.tax.form.sircip</field>
+        <field name="model">account.tax</field>
+        <field name="inherit_id" ref="account.view_tax_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='amount_type']" position="after">
+                <field name="l10n_ar_sircip_record_type" invisible="amount_type != 'sircip'" required="amount_type == 'sircip'"/>
+            </xpath>
+            <!-- The perception takes its aliquot from the padron: only the "no inscripto" and surcharge have an amount -->
+            <xpath expr="//label[@for='amount']" position="before">
+                <label for="amount" invisible="amount_type != 'sircip' or l10n_ar_sircip_record_type == '1'"/>
+                <div invisible="amount_type != 'sircip' or l10n_ar_sircip_record_type == '1'">
+                    <field name="amount" class="oe_inline" nolabel="1"/>
+                    <span class="o_form_label oe_inline">%</span>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

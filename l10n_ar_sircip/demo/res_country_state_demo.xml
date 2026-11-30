@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Provinces of the original Stage 1 (01/07/2026), postponed to 01/12/2026 (Disp. Presidencia 7/2026).
+         Source: https://docs.google.com/spreadsheets/d/1yqf8C6ztxJZsmEQRC4-g2RttgMoJCqMi-Y-0_1mlugE
+         The rest (CABA, Buenos Aires, Catamarca, Córdoba, Chubut, La Pampa, La Rioja, Misiones, Neuquén, Santa Cruz)
+         are marked by each customer as they take effect. -->
+
+    <!-- Chaco: RES-2025-22-20-1 / RES-2026-6-20-1 -->
+    <record id="base.state_ar_h" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- Jujuy: Res. Gral. 1712/25 -->
+    <record id="base.state_ar_y" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- Mendoza: Res. 33/2025 / Res. 05/2026 -->
+    <record id="base.state_ar_m" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- Río Negro: Res. 407/2025 / Res. 54/2026 -->
+    <record id="base.state_ar_r" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- Salta: RG 10/2025 -->
+    <record id="base.state_ar_a" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- San Juan: Res. DGR 742/25 -->
+    <record id="base.state_ar_j" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- Santiago del Estero: Res. 11/25 / Res. 11/26 -->
+    <record id="base.state_ar_g" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+    <!-- Tierra del Fuego: Res. 366/25 / Res. 908/25 -->
+    <record id="base.state_ar_v" model="res.country.state">
+        <field name="l10n_ar_is_sircip" eval="True"/>
+    </record>
+
+</odoo>

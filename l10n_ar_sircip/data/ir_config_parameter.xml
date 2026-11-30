@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <!-- Off by default. Set it to 1 to offer the "Load test padron" button (fictitious CUITs) in Accounting settings.
+         Never in a production database. Databases with demo data offer it without this parameter. -->
+    <record id="param_allow_test_padron" model="ir.config_parameter">
+        <field name="key">l10n_ar_sircip.allow_test_padron</field>
+        <field name="value">0</field>
+    </record>
+
+</odoo>

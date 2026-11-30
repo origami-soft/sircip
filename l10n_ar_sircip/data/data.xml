@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Jurisdiction of the SIRCIP padron and taxes (Odoo 17 identifies jurisdictions with tags). It is not a province:
+         its code (925) is not one of the 901-924 of the IIBB jurisdictions. -->
+    <record id="tag_jurisdiccion_sircip" model="account.account.tag">
+        <field name="name">Jur: SIRCIP</field>
+        <field name="applicability">taxes</field>
+        <field name="country_id" ref="base.ar"/>
+        <field name="jurisdiction_code">925</field>
+    </record>
+
+    <record id="tag_perc_iibb_sircip_aplicada" model="account.account.tag">
+        <field name="name">Perc IIBB SIRCIP Aplicada</field>
+        <field name="applicability">taxes</field>
+        <field name="country_id" ref="base.ar"/>
+    </record>
+
+    <!-- Jurisdiction code of each province: Odoo 17 only has it on the tags. It is the index of the province in the
+         padron field 7 and the jurisdiction (field 7) of the DDJJ. -->
+    <record id="base.state_ar_c" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">901</field>
+    </record>
+    <record id="base.state_ar_b" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">902</field>
+    </record>
+    <record id="base.state_ar_k" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">903</field>
+    </record>
+    <record id="base.state_ar_x" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">904</field>
+    </record>
+    <record id="base.state_ar_w" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">905</field>
+    </record>
+    <record id="base.state_ar_h" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">906</field>
+    </record>
+    <record id="base.state_ar_u" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">907</field>
+    </record>
+    <record id="base.state_ar_e" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">908</field>
+    </record>
+    <record id="base.state_ar_p" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">909</field>
+    </record>
+    <record id="base.state_ar_y" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">910</field>
+    </record>
+    <record id="base.state_ar_l" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">911</field>
+    </record>
+    <record id="base.state_ar_f" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">912</field>
+    </record>
+    <record id="base.state_ar_m" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">913</field>
+    </record>
+    <record id="base.state_ar_n" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">914</field>
+    </record>
+    <record id="base.state_ar_q" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">915</field>
+    </record>
+    <record id="base.state_ar_r" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">916</field>
+    </record>
+    <record id="base.state_ar_a" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">917</field>
+    </record>
+    <record id="base.state_ar_j" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">918</field>
+    </record>
+    <record id="base.state_ar_d" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">919</field>
+    </record>
+    <record id="base.state_ar_z" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">920</field>
+    </record>
+    <record id="base.state_ar_s" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">921</field>
+    </record>
+    <record id="base.state_ar_g" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">922</field>
+    </record>
+    <record id="base.state_ar_v" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">923</field>
+    </record>
+    <record id="base.state_ar_t" model="res.country.state">
+        <field name="l10n_ar_jurisdiction_code">924</field>
+    </record>
+
+    <!-- Adhered provinces (l10n_ar_is_sircip) are set by each customer as jurisdictions start SIRCIP -->
+
+</odoo>

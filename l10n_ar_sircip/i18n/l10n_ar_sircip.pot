@@ -1,0 +1,322 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* l10n_ar_sircip
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 14:01+0000\n"
+"PO-Revision-Date: 2026-11-30 14:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/hooks.py:58
+msgid ""
+"The chart of accounts of %(company)s has no account for applied IIBB perceptions. Set the 'SIRCIP Perception Account' in the Accounting settings."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_account_fiscal_position__l10n_ar_sircip_warning
+msgid "SIRCIP Warning"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_fiscal_position.py:103
+msgid ""
+"This fiscal position must be the last one (highest sequence) among the perception ones. %(positions)s tie with it and come after it, so Odoo picks this one and never applies them."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_fiscal_position.py:111
+msgid ""
+"This fiscal position ties with %(sircip)s and comes after it, so Odoo picks that one and never applies this one: give it a lower sequence."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_fiscal_position.py:53
+msgid ""
+"This fiscal position has perceptions but not the SIRCIP taxes: they are added when saving."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_fiscal_position.py:61
+msgid ""
+"Perceptions of provinces adhered to SIRCIP: %(states)s. They are now collected through SIRCIP, remove those taxes."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields.selection,name:l10n_ar_sircip.selection__account_journal__settlement_tax__iibb_aplicado_sircip
+msgid "TXT DDJJ SIRCIP (módulo SIRCIP)"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_journal.py:101
+msgid "When filing the DDJJ in the SIRCIP portal, type these values by hand:"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_journal.py:116
+msgid ""
+"Credit note %(move)s has no original invoice. It is mandatory in the SIRCIP DDJJ."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_journal.py:136
+msgid ""
+"The delivery province of %(move)s has no jurisdiction code, required by the SIRCIP DDJJ."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_journal.py:102
+msgid "Number of records: %(count)s"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_journal.py:103
+msgid "Total amount: %(total)s"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields.selection,name:l10n_ar_sircip.selection__account_tax__amount_type__sircip
+msgid "Percepción SIRCIP"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_account_tax__l10n_ar_sircip_record_type
+msgid "SIRCIP Record Type"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_account_tax__l10n_ar_sircip_record_type
+msgid ""
+"Record type (field 5) with which this tax is reported in the SIRCIP DDJJ file. It also defines how the tax is computed:\n"
+"* 1 - Percepción: the letter aliquot of the customer in the SIRCIP padron.\n"
+"* 4 - No inscripto: the tax amount, if the customer is not in the padron and the delivery is in a province adhered to SIRCIP.\n"
+"* 5 - Sobretasa: the tax amount, if the customer is in the padron and has digit 2 (adhered, no alta) in the delivery province."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_tax.py:44
+msgid "The SIRCIP taxes need a SIRCIP record type (tax %s)."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_tax.py:47
+msgid ""
+"The SIRCIP record type only applies to taxes computed as SIRCIP (tax %s)."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_tax.py:52
+msgid ""
+"The SIRCIP taxes need the tag %(tag)s in their repartition lines (tax %(tax)s)."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/account_tax.py:140
+msgid ""
+"No SIRCIP padron loaded for the period %(from)s to %(to)s. Upload it at 'Accounting / Configuration / AFIP / Company Aliquot Padron' using the 'SIRCIP' jurisdiction."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_company__l10n_ar_sircip_agent
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid "SIRCIP Perception Agent"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_company__l10n_ar_sircip_agent
+msgid ""
+"The company is a SIRCIP perception agent. Saving the settings with this option creates the SIRCIP taxes, account, fiscal position and settlement journal, and adds the SIRCIP taxes to the fiscal positions with perceptions."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_company__l10n_ar_sircip_account_id
+msgid "SIRCIP Perception Account"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_company__l10n_ar_sircip_account_id
+msgid ""
+"Account of the SIRCIP perceptions. If empty, it is created next to the applied IIBB perceptions of the chart of accounts."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/res_company_jurisdiction_padron.py:69
+msgid ""
+"The SIRCIP padron file is for period %(period)s, but it is loaded from %(date)s. Load it for the month of its period."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/res_company_jurisdiction_padron.py:85
+msgid "The SIRCIP padron ZIP file must contain a single file."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_config_settings__l10n_ar_sircip_can_load_test_padron
+msgid "Can Load SIRCIP Test Padron"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_config_settings__l10n_ar_sircip_state_ids
+msgid "SIRCIP Adhered Provinces"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_config_settings__l10n_ar_sircip_state_ids
+msgid ""
+"Provinces adhered to SIRCIP, shared by all the companies. Out of the padron, a customer gets the 2% 'no inscripto' perception only if the delivery is in one of them."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/res_config_settings.py:55
+msgid "The SIRCIP test padron can not be loaded in this database."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: code:addons/l10n_ar_sircip/models/res_config_settings.py:64
+msgid "SIRCIP test padron loaded for the previous and the current month."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_country_state__l10n_ar_jurisdiction_code
+msgid "Jurisdiction Code"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_country_state__l10n_ar_jurisdiction_code
+msgid ""
+"Code of the jurisdiction (901 to 924) used by the Argentinian tax authorities in the IIBB files. Odoo 17 keeps it on the jurisdiction tags only, so it is loaded here by l10n_ar_sircip for the DDJJ and for reading the padron field 7."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_country_state__l10n_ar_is_sircip
+msgid "Adhered to SIRCIP"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_country_state__l10n_ar_is_sircip
+msgid ""
+"Indicates that the province adheres to the SIRCIP (Sistema de Recaudación del Control sobre Ingresos Brutos de Convenio Multilateral). Invoices to customers with a delivery address in this province may generate SIRCIP perceptions."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_partner_arba_alicuot__l10n_ar_sircip_in_padron
+msgid "In the SIRCIP Padron"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_partner_arba_alicuot__l10n_ar_sircip_letter
+msgid "SIRCIP Letter"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_partner_arba_alicuot__l10n_ar_sircip_letter
+msgid "Unique aliquot letter (A to X)."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_partner_arba_alicuot__l10n_ar_sircip_campo7
+msgid "SIRCIP Field 7"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,help:l10n_ar_sircip.field_res_partner_arba_alicuot__l10n_ar_sircip_campo7
+msgid "One digit per jurisdiction (1 to 5), read right to left."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid ""
+"Creates the SIRCIP taxes, account, fiscal position and settlement journal, and adds the SIRCIP taxes to the fiscal positions with perceptions, also to the ones created later."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid "Add the provinces as they adhere, following the"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid "official list"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid ""
+"No province is marked as adhered: customers out of the padron get no SIRCIP perception, not even the 2% \"no inscripto\"."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid "Load test padron"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.res_config_settings_view_form_sircip
+msgid ""
+"Loads a padron with fictitious CUITs for the previous and the current month, to try SIRCIP without a real file. Not available in production databases."
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model_terms:ir.ui.view,arch_db:l10n_ar_sircip.view_res_country_state_form_sircip
+msgid "SIRCIP"
+msgstr ""
+
+
+#. module: l10n_ar_sircip
+#: model:ir.model.fields,field_description:l10n_ar_sircip.field_res_download_files_wizard__notes
+msgid "Notes"
+msgstr ""
