@@ -240,3 +240,16 @@ Créditos
 
 * ADHOC SA (módulo original para Odoo 18)
 * Origami Software (adaptación a Odoo 17)
+
+Contribuidores
+--------------
+
+* ADHOC SA: módulo original.
+* Origami Software: adaptación y mantenimiento de las versiones 17.0, 18.0 y 19.0 en este repositorio.
+
+Licencia
+--------
+
+Este módulo es software libre bajo la licencia `LGPL-3 <https://www.gnu.org/licenses/lgpl-3.0.html>`_.
+Conserva el aviso de copyright de ADHOC SA, autor original; las modificaciones son de Origami Software y se
+publican bajo la misma licencia.
