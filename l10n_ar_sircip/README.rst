@@ -4,6 +4,11 @@
    :alt: ADHOC SA
    :target: https://www.adhoc.com.ar
 
+.. |origami_logo| image:: https://raw.githubusercontent.com/fsuleorigami/sircip/19.0/docs/origami-logo.png
+   :alt: Origami Software
+   :target: https://github.com/fsuleorigami
+   :height: 60px
+
 .. |icon| image:: https://raw.githubusercontent.com/ingadhoc/maintainer-tools/master/resources/adhoc-icon.png
 
 .. image:: https://img.shields.io/badge/license-LGPL--3-blue.png
@@ -353,7 +358,7 @@ Autores
 Maintainer
 ----------
 
-|company_logo|
+|company_logo| |origami_logo|
 
 Contribuidores
 --------------
