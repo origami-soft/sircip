@@ -253,3 +253,16 @@ Licencia
 Este módulo es software libre bajo la licencia `LGPL-3 <https://www.gnu.org/licenses/lgpl-3.0.html>`_.
 Conserva el aviso de copyright de ADHOC SA, autor original; las modificaciones son de Origami Software y se
 publican bajo la misma licencia.
+
+Créditos
+--------
+
+.. image:: https://raw.githubusercontent.com/ingadhoc/maintainer-tools/master/resources/adhoc-logo.png
+   :alt: ADHOC SA
+   :target: https://www.adhoc.com.ar
+   :height: 60px
+
+.. image:: https://raw.githubusercontent.com/fsuleorigami/sircip/17.0/docs/origami-logo.png
+   :alt: Origami Software
+   :target: https://github.com/fsuleorigami
+   :height: 60px

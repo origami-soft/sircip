@@ -1,6 +1,11 @@
 
 
 # SIRCIP - Percepciones Convenio Multilateral
+
+<a href="https://www.adhoc.com.ar"><img src="https://raw.githubusercontent.com/ingadhoc/maintainer-tools/master/resources/adhoc-logo.png" alt="ADHOC SA" height="60"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/fsuleorigami"><img src="https://raw.githubusercontent.com/fsuleorigami/sircip/17.0/docs/origami-logo.png" alt="Origami Software" height="60"></a>
+
 [![Pre-commit Status](https://github.com/fsuleorigami/sircip/actions/workflows/pre-commit.yml/badge.svg?branch=17.0)](https://github.com/fsuleorigami/sircip/actions/workflows/pre-commit.yml?query=branch%3A17.0)
 
 <!-- /!\ do not modify above this line -->
