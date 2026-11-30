@@ -1,0 +1,26 @@
+# Do NOT update manually; changes here will be overwritten by Copier
+_src_path: C:\Users\PANCHO SULE\AppData\Local\Temp\claude\d4b0dfb5ea9e034e\72a82618-d0fd-47fd-bbb5-c2a68ad09270\scratchpad\tpl\tpl_ok
+additional_ruff_rules: []
+convert_readme_fragments_to_markdown: true
+enable_checklog_odoo: true
+generate_requirements_txt: true
+github_check_license: true
+github_ci_extra_env: {}
+github_enable_codecov: false
+github_enable_makepot: false
+github_enable_stale_action: true
+github_enforce_dev_status_compatibility: true
+include_wkhtmltopdf: false
+odoo_test_flavor: Both
+odoo_version: 18.0
+org_name: Origami Software
+org_slug: fsuleorigami
+postgres_image: ''
+rebel_module_groups: []
+repo_description: 'SIRCIP perception agent (Convenio Multilateral, Argentina): l10n_ar_sircip'
+repo_name: SIRCIP - Percepciones Convenio Multilateral
+repo_slug: sircip
+repo_website: https://github.com/fsuleorigami/sircip
+use_pyproject_toml: true
+use_ruff: true
+
