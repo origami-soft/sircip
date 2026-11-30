@@ -6,9 +6,10 @@
     "name": "SIRCIP - Percepciones Convenio Multilateral",
     "version": "18.0.1.0.0",
     "category": "Localization/Argentina",
-    "author": "ADHOC SA",
-    "website": "www.adhoc.com.ar",
+    "author": "ADHOC SA, Origami Software",
+    "website": "https://github.com/fsuleorigami/sircip",
     "license": "LGPL-3",
+    "maintainers": ["fsuleorigami"],
     "summary": "Módulo exclusivo para empresas Agentes de Percepción del SIRCIP (Sistema de Recaudación del Control sobre Ingresos Brutos de Convenio Multilateral). Gestiona la carga de padrones, el cálculo de alícuotas y sobrealícuotas por provincia, y la generación del TXT de presentación de DDJJ.",
     "depends": [
         "l10n_ar_account_tax_settlement",
